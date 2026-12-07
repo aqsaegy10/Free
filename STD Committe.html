@@ -1225,7 +1225,7 @@
   const committees = new Set(ROWS.map(r => r.committee));
   el.stats.innerHTML =
     'إجمالي الطلاب: <b>' + ROWS.length.toLocaleString('ar-EG') + '</b>' +
-    ' &nbsp;•&nbsp; اللجان: <b>' + committees.size + '</b>';
+    ' &nbsp;•&nbsp; ***: <b>' + committees.size + '</b>';
 
   render();
   el.q.focus();
