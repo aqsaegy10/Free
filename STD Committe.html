@@ -221,9 +221,9 @@
       </div>
     </div>
     <div class="modal-grid">
-      <div class="field"><span class="f-label">رقم اللجنة</span><span class="f-value" id="mCommittee">—</span></div>
-      <div class="field highlight"><span class="f-label">رقم الجلوس</span><span class="f-value" id="mSeat">—</span></div>
-      <div class="field"><span class="f-label">مقر اللجنة</span><span class="f-value" id="mLocation">—</span></div>
+      <div class="field"><span class="f-label">رقم الجلوس</span><span class="f-value" id="mCommittee">—</span></div>
+      <div class="field highlight"><span class="f-label">رقم اللجنة</span><span class="f-value" id="mSeat">—</span></div>
+      <div class="field"><span class="f-label">مقر الجلوس</span><span class="f-value" id="mLocation">—</span></div>
       <div class="field"><span class="f-label">الشعبة</span><span class="f-value" id="mShoba">—</span></div>
     </div>
   </div>
@@ -234,7 +234,7 @@
   'use strict';
 
   /* ============================================================
-     البيانات المدمجة — 788 طالبًا (الاسم|الشعبة|اللجنة|رقم الجلوس|مقر اللجنة)
+     البيانات المدمجة — 788 طالبًا (الاسم|الشعبة|الجلوس|رقم اللجنة|مقر الجلوس)
      ============================================================ */
   const DATA = String.raw`
 ابوبكر مصعب عمر احمد|07/1|7001|1|07/1
@@ -1112,7 +1112,7 @@
     if (!q) {
       el.results.innerHTML =
         '<div class="empty"><span class="big">🔎</span>اكتب اسم الطالب أو جزءًا منه لعرض النتائج' +
-        '<small>يمكنك البحث أيضًا برقم اللجنة أو الشعبة</small></div>';
+        '<small>يمكنك البحث أيضًا برقم الجلوس أو الشعبة</small></div>';
       return;
     }
 
@@ -1130,9 +1130,9 @@
           <span class="r-sub">
             <span>الشعبة ${esc(r.shoba)}</span>
             <span class="dot">•</span>
-            <span>لجنة ${esc(r.committee)}</span>
+            <span>جلوس ${esc(r.committee)}</span>
             <span class="dot">•</span>
-            <span>جلوس ${esc(r.seat)}</span>
+            <span>لجنة ${esc(r.seat)}</span>
           </span>
         </span>
         <span class="r-arrow">↗</span>
